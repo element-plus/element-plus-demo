@@ -5,6 +5,7 @@ import App from './App.vue'
 
 import './styles/tailwind.css'
 import './styles/main.scss'
+// import 'element-plus/dist/index.css'
 
 const app = createApp(App)
 const router = createRouter({
