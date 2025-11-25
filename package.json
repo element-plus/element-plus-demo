@@ -13,12 +13,13 @@
     "postinstall": "npx simple-git-hooks"
   },
   "dependencies": {
+    "@element-plus/icons-vue": "^2.3.2",
     "@tailwindcss/vite": "^4.1.10",
     "@vueuse/core": "^13.3.0",
-    "element-plus": "latest",
+    "element-plus": "https://pkg.pr.new/element-plus/element-plus@039ad2e",
     "tailwindcss": "^4.1.10",
-    "vue": "latest",
-    "vue-router": "^4.5.1"
+    "vue": "3.5.24",
+    "vue-router": "^4.6.3"
   },
   "devDependencies": {
     "@antfu/eslint-config": "^4.14.1",
@@ -36,7 +37,7 @@
     "typescript": "^5.8.3",
     "unplugin-auto-import": "^19.3.0",
     "unplugin-vue-components": "^28.7.0",
-    "unplugin-vue-router": "^0.12.0",
+    "unplugin-vue-router": "^0.17.0",
     "vite": "^6.3.5",
     "vitest": "^3.2.3",
     "vue-tsc": "^2.2.10"
