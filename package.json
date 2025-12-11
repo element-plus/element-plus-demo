@@ -15,7 +15,7 @@
   "dependencies": {
     "@tailwindcss/vite": "^4.1.10",
     "@vueuse/core": "^13.3.0",
-    "element-plus": "latest",
+    "element-plus": "https://pkg.pr.new/element-plus/element-plus@54b049e",
     "tailwindcss": "^4.1.10",
     "vue": "latest",
     "vue-router": "^4.5.1"
@@ -30,7 +30,7 @@
     "eslint-plugin-format": "^1.0.1",
     "jsdom": "^26.1.0",
     "lint-staged": "^16.1.0",
-    "sass": "^1.90.0",
+    "sass": "^1.96.0",
     "simple-git-hooks": "^2.13.0",
     "taze": "^19.1.0",
     "typescript": "^5.8.3",
